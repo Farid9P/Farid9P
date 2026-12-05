@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+<title id="title">Farid Roman Calderon</title>
+<desc id="desc">Ingeniería de Sistemas. Datos, inteligencia de negocios y desarrollo de software.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101f32"/><stop offset="1" stop-color="#183b49"/></linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#bbd6df" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="292" rx="14" fill="url(#bg)"/>
+<rect x="810" width="390" height="292" fill="url(#grid)"/>
+<rect x="48" y="48" width="42" height="4" rx="2" fill="#63d4bd"/>
+<text x="48" y="113" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Farid Roman Calderon</text>
+<text x="49" y="160" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#d7e4eb">Datos, BI y desarrollo de software</text>
+<text x="49" y="224" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#a4becb">Ingeniería de Sistemas · Universidad Nacional de Ingeniería</text>
+<g transform="translate(920 62)" fill="none" stroke="#8be0d1" stroke-width="1.5" opacity=".65">
+<rect x="0" y="32" width="155" height="118" rx="12"/>
+<rect x="40" y="0" width="155" height="118" rx="12" opacity=".4"/>
+<path d="M24 63h60M24 85h105M24 107h82" stroke-linecap="round"/>
+<circle cx="128" cy="128" r="4" fill="#8be0d1" stroke="none"/>
+</g>
+</svg>
